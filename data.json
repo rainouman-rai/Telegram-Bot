@@ -1,0 +1,21 @@
+{
+    "users": {},
+    "balances": {},
+    "wallets": {},
+    "referrals": {},
+    "withdraw_requests": [],
+    "tasks": [
+        {
+            "id": 1,
+            "title": "Join our Telegram Channel",
+            "reward": 10,
+            "link": "https://t.me/rainouman"
+        },
+        {
+            "id": 2,
+            "title": "Follow us on Instagram",
+            "reward": 15,
+            "link": "https://instagram.com/yourpage"
+        }
+    ]
+}
